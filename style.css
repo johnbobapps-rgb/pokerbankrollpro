@@ -194,3 +194,10 @@ section.alt .card { background: var(--bg); }
 /* App icon in the hero */
 .hero-icon { display: block; width: 132px; height: 132px; border-radius: 30px; margin: 0 auto 18px; box-shadow: 0 18px 40px rgba(0,0,0,.45); }
 .brand img { border-radius: 8px; }
+
+/* v1.2 — new features */
+.new-tag { display: inline-block; background: rgba(47,203,122,.14); color: var(--accent); font-weight: 700; font-size: .78rem; letter-spacing: .12em; padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
+.split.center { align-items: center; }
+.shot-pair { display: flex; gap: 16px; justify-content: center; }
+.shot-pair img { width: 47%; max-width: 230px; height: auto; border-radius: 26px; border: 1px solid var(--line); box-shadow: 0 20px 40px rgba(0,0,0,.45); }
+.shot-pair img:last-child { margin-top: 36px; }
